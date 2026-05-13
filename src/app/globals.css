@@ -1,26 +1,111 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+
+  /* Clinic design tokens */
+  --color-charcoal: #2B2B2B;
+  --color-charcoal-soft: #3D3D3D;
+  --color-warm-white: #FAF8F4;
+  --color-warm-cream: #F5F0E8;
+  --color-warm-beige: #EDE5D8;
+  --color-travertine: #C8BAA8;
+  --color-warm-gold: #C5A882;
+  --color-muted-stone: #9A9690;
+  --color-border-stone: #DDD9D4;
+  --color-error: #B84A4A;
+  --color-success: #5E7862;
+  --color-rose: #C4A09A;
+  --color-rose-light: #E8D5D2;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --background: #FAF8F4;
+  --foreground: #2B2B2B;
+  --card: #F5F0E8;
+  --card-foreground: #2B2B2B;
+  --popover: #FAF8F4;
+  --popover-foreground: #2B2B2B;
+  --primary: #2B2B2B;
+  --primary-foreground: #FAF8F4;
+  --secondary: #EDE5D8;
+  --secondary-foreground: #2B2B2B;
+  --muted: #EDE5D8;
+  --muted-foreground: #9A9690;
+  --accent: #C5A882;
+  --accent-foreground: #2B2B2B;
+  --destructive: #B84A4A;
+  --border: #DDD9D4;
+  --input: #DDD9D4;
+  --ring: #C8BAA8;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-color: #FAF8F4;
+    color: #2B2B2B;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 400;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Utility classes matching design tokens */
+.bg-warm-white { background-color: #FAF8F4; }
+.bg-warm-cream { background-color: #F5F0E8; }
+.bg-warm-beige { background-color: #EDE5D8; }
+.bg-charcoal { background-color: #2B2B2B; }
+.text-charcoal { color: #2B2B2B; }
+.text-charcoal-soft { color: #3D3D3D; }
+.text-gold { color: #C5A882; }
+.text-muted-stone { color: #9A9690; }
+.border-stone { border-color: #DDD9D4; }
+.text-travertine { color: #C8BAA8; }
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F5F0E8; }
+::-webkit-scrollbar-thumb { background: #C8BAA8; border-radius: 3px; }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #C5A882;
+  outline-offset: 2px;
 }

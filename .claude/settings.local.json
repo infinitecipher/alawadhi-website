@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.mariamalawadhi.com)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(cp \"/Users/jrdev/Downloads/WhatsApp Image 2026-05-12 at 18.13.04.jpeg\" /Users/jrdev/projects/react/alawadhi-website/public/images/clinic/atrium-closeup.jpeg)",
+      "Bash(cp \"/Users/jrdev/Downloads/WhatsApp Image 2026-05-12 at 18.16.50.jpeg\" /Users/jrdev/projects/react/alawadhi-website/public/images/clinic/atrium-wide.jpeg)",
+      "Bash(cp \"/Users/jrdev/Downloads/WhatsApp Image 2026-05-12 at 18.12.51 \\(1\\).jpeg\" /Users/jrdev/projects/react/alawadhi-website/public/images/clinic/corridor.jpeg)",
+      "Bash(cp \"/Users/jrdev/Downloads/WhatsApp Image 2026-05-12 at 18.12.17.jpeg\" /Users/jrdev/projects/react/alawadhi-website/public/images/clinic/awards-reception.jpeg)",
+      "Bash(cp \"/Users/jrdev/Downloads/WhatsApp Image 2026-05-12 at 18.12.51.jpeg\" /Users/jrdev/projects/react/alawadhi-website/public/images/clinic/atrium-evening.jpeg)",
+      "Bash(python3 -c \"import json,sys; p=json.load\\(sys.stdin\\); print\\(p['version']\\)\")",
+      "Bash(xargs sed -i '' -e s/96596914125/96522269308/g -e 's/+965 9691 4125/+965 2226 9308/g' -e 's/965 9691 4125/965 2226 9308/g')"
+    ]
+  }
+}
