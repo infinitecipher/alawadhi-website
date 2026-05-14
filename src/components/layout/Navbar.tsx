@@ -12,8 +12,9 @@ const navLinks = [
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/conditions", label: "Conditions" },
-  { href: "/gallery", label: "Gallery" },
   { href: "/team", label: "Team" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/media", label: "Media" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
@@ -76,7 +77,7 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 flex-shrink-0">
             <Image
-              src="/images/logo/logo.jpeg"
+              src="/images/logo/logo.png"
               alt="Dr. Mariam Alawadhi Polyclinic"
               width={120}
               height={48}
@@ -154,7 +155,7 @@ export function Navbar() {
                 style={{ borderColor: "#DDD9D4" }}
               >
                 <Image
-                  src="/images/logo/logo.jpeg"
+                  src="/images/logo/logo.png"
                   alt="Dr. Mariam Alawadhi Polyclinic"
                   width={100}
                   height={40}

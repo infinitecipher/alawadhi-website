@@ -97,9 +97,8 @@ export default function ServicesPage() {
                     const Icon = iconMap[service.icon] || Brain;
                     return (
                       <motion.div key={service.slug} variants={fadeUp}>
-                        <Link
-                          href={`/services/${service.slug}`}
-                          className="group block h-full p-8 rounded-2xl border transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
+                        <div
+                          className="h-full p-8 rounded-2xl border"
                           style={{
                             backgroundColor: cat.id === "advanced" ? "#FAF8F4" : "#F5F0E8",
                             borderColor: "#DDD9D4",
@@ -118,18 +117,12 @@ export default function ServicesPage() {
                             {service.title}
                           </h3>
                           <p
-                            className="text-sm font-sans leading-relaxed mb-5"
+                            className="text-sm font-sans leading-relaxed"
                             style={{ color: "#9A9690" }}
                           >
                             {service.description}
                           </p>
-                          <span
-                            className="text-sm font-sans font-medium group-hover:text-[#C5A882] transition-colors"
-                            style={{ color: "#3D3D3D" }}
-                          >
-                            Learn more →
-                          </span>
-                        </Link>
+                        </div>
                       </motion.div>
                     );
                   })}

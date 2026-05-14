@@ -117,11 +117,11 @@ export function ResourcesPreview() {
           className="mt-10 text-center"
         >
           <Link
-            href="/resources"
+            href="/media"
             className="inline-flex items-center gap-2 text-sm font-sans font-medium hover:text-[#C5A882] transition-colors"
             style={{ color: "#3D3D3D" }}
           >
-            Explore all resources →
+            Visit our media page →
           </Link>
         </motion.div>
       </div>

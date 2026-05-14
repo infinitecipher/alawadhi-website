@@ -94,9 +94,8 @@ export default function ConditionsPage() {
                     const Icon = iconMap[condition.icon] || CloudRain;
                     return (
                       <motion.div key={condition.slug} variants={fadeUp}>
-                        <Link
-                          href={`/conditions/${condition.slug}`}
-                          className="group block h-full p-6 rounded-2xl border transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
+                        <div
+                          className="h-full p-6 rounded-2xl border"
                           style={{
                             backgroundColor: idx % 2 === 0 ? "#F5F0E8" : "#FAF8F4",
                             borderColor: "#DDD9D4",
@@ -121,13 +120,7 @@ export default function ConditionsPage() {
                               </p>
                             </div>
                           </div>
-                          <div
-                            className="mt-4 text-sm font-sans font-medium group-hover:text-[#C5A882] transition-colors"
-                            style={{ color: "#3D3D3D" }}
-                          >
-                            Learn more →
-                          </div>
-                        </Link>
+                        </div>
                       </motion.div>
                     );
                   })}

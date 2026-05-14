@@ -56,11 +56,11 @@ export function WomensHealthSpotlight() {
             </motion.p>
             <motion.div variants={fadeUp}>
               <Link
-                href="/womens-health"
+                href="/book"
                 className="inline-flex items-center justify-center h-12 px-7 rounded-full text-sm font-sans font-medium transition-all hover:opacity-90 active:scale-95"
                 style={{ backgroundColor: "#2B2B2B", color: "#FAF8F4", minHeight: "44px" }}
               >
-                Women&apos;s Mental Health →
+                Book with Dr. Mariam →
               </Link>
             </motion.div>
           </motion.div>

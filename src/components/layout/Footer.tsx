@@ -15,8 +15,7 @@ export function Footer() {
               alt="Dr. Mariam Alawadhi Polyclinic"
               width={140}
               height={56}
-              className="object-contain h-12 w-auto"
-              style={{ filter: "brightness(0) invert(1)" }}
+              className="object-contain h-14 w-auto rounded-sm"
             />
             <p className="text-sm leading-relaxed" style={{ color: "#9A9690" }}>
               Kuwait&apos;s leading mental health clinic, offering compassionate, evidence-based
@@ -58,7 +57,8 @@ export function Footer() {
                 { href: "/team", label: "Our Team" },
                 { href: "/services", label: "Services" },
                 { href: "/conditions", label: "Conditions" },
-                { href: "/womens-health", label: "Women's Health" },
+                { href: "/gallery", label: "Gallery" },
+                { href: "/media", label: "Podcast & Media" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link
@@ -76,15 +76,12 @@ export function Footer() {
           {/* Column 3: Resources */}
           <div>
             <h3 className="text-sm font-sans font-semibold uppercase tracking-wider mb-5" style={{ color: "#FAF8F4" }}>
-              Resources
+              Help & Info
             </h3>
             <ul className="space-y-3">
               {[
-                { href: "/resources", label: "Articles & Guides" },
-                { href: "/media", label: "Podcast & Media" },
-                { href: "/gallery", label: "Gallery" },
                 { href: "/faq", label: "FAQ" },
-                { href: "/reviews", label: "Patient Reviews" },
+                { href: "/book", label: "Book Appointment" },
                 { href: "/emergency", label: "Emergency Help" },
               ].map((link) => (
                 <li key={link.href}>
@@ -151,14 +148,11 @@ export function Footer() {
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-sans" style={{ color: "#9A9690" }}>
           <span>© 2026 Dr. Mariam Alawadhi Polyclinic. All rights reserved.</span>
           <div className="flex gap-5">
-            <Link href="/privacy" className="hover:text-white transition-colors">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-white transition-colors">
-              Terms of Service
-            </Link>
             <Link href="/emergency" className="hover:text-white transition-colors">
               Emergency
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
+              Contact
             </Link>
           </div>
         </div>
