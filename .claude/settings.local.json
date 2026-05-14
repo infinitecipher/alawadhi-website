@@ -16,7 +16,10 @@
       "Bash(convert --version)",
       "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d.get\\('version','?'\\)\\)\")",
       "Bash(magick public/images/logo/logo.jpeg '\\(' -clone 0 -resize 48x48 '\\)' '\\(' -clone 0 -resize 32x32 '\\)' '\\(' -clone 0 -resize 16x16 '\\)' -delete 0 src/app/favicon.ico)",
-      "Bash(magick public/images/logo/logo.jpeg -resize 180x180 src/app/apple-icon.png)"
+      "Bash(magick public/images/logo/logo.jpeg -resize 180x180 src/app/apple-icon.png)",
+      "Bash(npm view *)",
+      "Bash(npm install *)",
+      "Bash(npm audit *)"
     ]
   }
 }
