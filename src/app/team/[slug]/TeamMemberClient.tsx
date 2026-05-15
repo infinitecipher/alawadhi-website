@@ -138,15 +138,9 @@ export function TeamMemberClient({ member, relatedServices }: Props) {
                 </h2>
                 <ul className="space-y-3">
                   {relatedServices.map((service) => (
-                    <li key={service.slug}>
-                      <Link
-                        href={`/services/${service.slug}`}
-                        className="flex items-center gap-2 text-sm font-sans hover:text-[#C5A882] transition-colors"
-                        style={{ color: "#3D3D3D" }}
-                      >
-                        <span style={{ color: "#C5A882" }}>→</span>
-                        {service.title}
-                      </Link>
+                    <li key={service.slug} className="flex items-center gap-2 text-sm font-sans" style={{ color: "#3D3D3D" }}>
+                      <span style={{ color: "#C5A882" }}>→</span>
+                      {service.title}
                     </li>
                   ))}
                 </ul>

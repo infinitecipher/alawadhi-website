@@ -96,9 +96,8 @@ export function ServicesGrid() {
         >
           {featuredServices.map((service) => (
             <motion.div key={service.slug} variants={fadeUp}>
-              <Link
-                href={`/services/${service.slug}`}
-                className="group block h-full p-8 rounded-2xl border transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
+              <div
+                className="h-full p-8 rounded-2xl border"
                 style={{
                   backgroundColor: "#F5F0E8",
                   borderColor: "#DDD9D4",
@@ -119,14 +118,7 @@ export function ServicesGrid() {
                 <p className="text-sm font-sans leading-relaxed" style={{ color: "#9A9690" }}>
                   {service.description}
                 </p>
-                <div
-                  className="mt-5 text-sm font-sans font-medium flex items-center gap-1 transition-colors group-hover:text-[#C5A882]"
-                  style={{ color: "#3D3D3D" }}
-                >
-                  Learn more
-                  <span className="transition-transform group-hover:translate-x-1">→</span>
-                </div>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </motion.div>

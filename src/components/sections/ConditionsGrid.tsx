@@ -74,9 +74,8 @@ export function ConditionsGrid() {
         >
           {conditionItems.map((condition) => (
             <motion.div key={condition.slug} variants={fadeUp}>
-              <Link
-                href={`/conditions/${condition.slug}`}
-                className="group flex items-center gap-3 p-4 rounded-xl border transition-all duration-200 hover:shadow-sm hover:border-[#C8BAA8]"
+              <div
+                className="flex items-center gap-3 p-4 rounded-xl border"
                 style={{
                   backgroundColor: "#F5F0E8",
                   borderColor: "#DDD9D4",
@@ -84,7 +83,7 @@ export function ConditionsGrid() {
               >
                 <condition.icon
                   size={18}
-                  className="flex-shrink-0 transition-colors group-hover:text-[#C5A882]"
+                  className="flex-shrink-0"
                   style={{ color: "#9A9690" }}
                 />
                 <span
@@ -93,7 +92,7 @@ export function ConditionsGrid() {
                 >
                   {condition.label}
                 </span>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </motion.div>
