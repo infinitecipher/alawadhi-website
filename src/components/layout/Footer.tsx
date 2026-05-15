@@ -5,7 +5,7 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer style={{ backgroundColor: "#2B2B2B", color: "#C8BAA8" }}>
+    <footer className="pb-20 md:pb-0" style={{ backgroundColor: "#2B2B2B", color: "#C8BAA8" }}>
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Column 1: Brand */}
@@ -145,15 +145,31 @@ export function Footer() {
         className="border-t"
         style={{ borderColor: "rgba(200,186,168,0.15)" }}
       >
-        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-sans" style={{ color: "#9A9690" }}>
+        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans" style={{ color: "#9A9690" }}>
           <span>© 2026 Dr. Mariam Alawadhi Polyclinic. All rights reserved.</span>
-          <div className="flex gap-5">
-            <Link href="/emergency" className="hover:text-white transition-colors">
-              Emergency
-            </Link>
-            <Link href="/contact" className="hover:text-white transition-colors">
-              Contact
-            </Link>
+          <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
+            <div className="flex items-center gap-5">
+              <Link href="/emergency" className="hover:text-white transition-colors">
+                Emergency
+              </Link>
+              <Link href="/contact" className="hover:text-white transition-colors">
+                Contact
+              </Link>
+            </div>
+            <a
+              href="https://www.infinitecipher.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 opacity-60 hover:opacity-100 transition-opacity"
+            >
+              <span style={{ color: "#9A9690" }}>Developed by</span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/infinitecipher/nav-wordmark-dark.svg"
+                alt="Infinitecipher"
+                style={{ height: "20px", width: "auto" }}
+              />
+            </a>
           </div>
         </div>
       </div>

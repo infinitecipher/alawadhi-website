@@ -19,7 +19,10 @@
       "Bash(magick public/images/logo/logo.jpeg -resize 180x180 src/app/apple-icon.png)",
       "Bash(npm view *)",
       "Bash(npm install *)",
-      "Bash(npm audit *)"
+      "Bash(npm audit *)",
+      "Bash(npm why *)",
+      "Bash(npx tsc *)",
+      "Bash(node_modules/.bin/next build *)"
     ]
   }
 }
